@@ -44,7 +44,7 @@ touch](contact.qmd).
 ::: {.news-item}
 <span class="news-date">August 2026</span>
 
-Welcome to new PhD students **Judy Zhuo Chen** and **Amy Kennedy**!
+Welcome to new PhD students **Judy Chen** and **Amy Kennedy**!
 
 :::
 

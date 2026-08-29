@@ -39,9 +39,9 @@ Saloni Naik is the LInC lab manager.
 ::: {.person-card}
 ![](img/web/judy-zhuo-chen.webp){.person-photo fig-alt="Portrait of Judy Chen"}
 
-### Judy Zhuo Chen
+### Judy Chen
 
-Judy Zhuo Chen is a 1st year PhD student in Cognitive & Information Sciences.
+Judy Chen is a 1st year PhD student in Cognitive & Information Sciences.
 :::
 
 ::: {.person-card}
