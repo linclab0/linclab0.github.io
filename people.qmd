@@ -37,11 +37,11 @@ Saloni Naik is the LInC lab manager.
 :::: {.people-grid}
 
 ::: {.person-card}
-![](img/web/ellis-cain.webp){.person-photo fig-alt="Portrait of Ellis Cain"}
+![](img/web/judy-zhuo-chen.webp){.person-photo fig-alt="Portrait of Judy Chen"}
 
-### [Ellis Cain](https://ellisc.dev/)
+### Judy Zhuo Chen
 
-Ellis Cain is a 5th year PhD student in Cognitive & Information Sciences.
+Judy Zhuo Chen is a 1st year PhD student in Cognitive & Information Sciences.
 :::
 
 ::: {.person-card}
@@ -49,7 +49,7 @@ Ellis Cain is a 5th year PhD student in Cognitive & Information Sciences.
 
 ### Olivia Gawel
 
-Olivia Gawel is a 2nd year PhD student in Cognitive & Information Sciences.
+Olivia Gawel is a 3rd year PhD student in Cognitive & Information Sciences.
 :::
 
 ::: {.person-card}
@@ -57,15 +57,15 @@ Olivia Gawel is a 2nd year PhD student in Cognitive & Information Sciences.
 
 ### Yasemin Gokcen
 
-Yasemin Gokcen is a 4th year PhD student in Cognitive & Information Sciences.
+Yasemin Gokcen is a 5th year PhD student in Cognitive & Information Sciences.
 :::
 
 ::: {.person-card}
-![](img/web/tevin-williams.webp){.person-photo fig-alt="Portrait of Tevin Williams"}
+![](img/web/amy-kennedy.webp){.person-photo fig-alt="Portrait of Amy Kennedy"}
 
-### Tevin Williams
+### Amy Kennedy
 
-Tevin Williams is a 5th year PhD student in Cognitive & Information Sciences.
+Amy Kennedy is a 1st year PhD student in Cognitive & Information Sciences.
 :::
 
 ::::
@@ -73,18 +73,6 @@ Tevin Williams is a 5th year PhD student in Cognitive & Information Sciences.
 ## Undergraduate Research Assistants
 
 :::: {.name-grid}
-
-::: {.name-card}
-Ellis Hampton
-:::
-
-::: {.name-card}
-Mereal Jarjour
-:::
-
-::: {.name-card}
-Jonathan Rivera Lopez
-:::
 
 ::: {.name-card}
 Joe Shem
@@ -100,9 +88,13 @@ Devlan Smith
 
 ### Graduate
 
-Richard Ellks, M.S. 2022 (➝ research coordinator at Stanford)
+Ellis Cain, Ph.D. 2026 (➝ Postdoctoral Fellow at Kenyon College)
+
+Tevin Williams, Ph.D. 2026 (➝ Assistant Professor at Anderson University)
 
 Joyce Liu, M.S. 2023 (➝ PhD student at UC Merced)
+
+Richard Ellks, M.S. 2022 (➝ research coordinator at Stanford)
 
 ### Post-bacc
 
@@ -122,6 +114,10 @@ Isabella Dohnke
 
 Tina Fathollahi
 
+Ellis Hampton
+
+Mereal Jarjour
+
 Jacob Lawson
 
 Jet Mejia-Bohol
@@ -131,6 +127,8 @@ Aryaan Mishra
 Ma Angela Montiel (➝ PhD student at UC Santa Cruz)
 
 Vera Nicolette-Sanchez (➝ UC Merced)
+
+Jonathan Rivera Lopez
 
 Eduardo Santiago
 

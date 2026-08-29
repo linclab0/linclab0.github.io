@@ -41,6 +41,12 @@ touch](contact.qmd).
 
 ::: {.news-card}
 ## News
+::: {.news-item}
+<span class="news-date">August 2026</span>
+
+Welcome to new PhD students **Judy Zhuo Chen** and **Amy Kennedy**!
+
+:::
 
 ::: {.news-item}
 <span class="news-date">May 2026</span>

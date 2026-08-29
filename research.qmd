@@ -8,6 +8,14 @@ toc-title: "Years"
 
 ## 2026
 
+- [**Preserved topography, lateralization, selectivity, and within-network functional connectivity in older brains**](https://www.nature.com/articles/s41467-026-76598-x) </br>
+Billot, A., Jhingan, N., Varkanitsa, M., Wolna, A., Shain, C., Blank, I., Ryskin, R., Kiran, S., & Fedorenko, E. </br>
+Paper in _Nature Communications_
+
+- **Population turnover in language evolution explains age-related differences in language preferences.** </br>
+Cain, E., Smaldino, P., & Ryskin, R. </br>
+Talk at _Cultural Evolution Society, Rabat, Morocco_
+
 - [**The Role of Memory in Noisy-Channel Inference during Language Comprehension.**](https://hsp2026.org/posters/upload_117.pdf) </br>
 Gawel, O. & Ryskin, R. </br>
 Poster at _Human Sentence Processing (HSP), MIT_
