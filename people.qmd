@@ -70,9 +70,17 @@ Amy Kennedy is a 1st year PhD student in Cognitive & Information Sciences.
 
 ::::
 
-## Undergraduate Research Assistants
+## Research Assistants
 
 :::: {.name-grid}
+
+::: {.name-card}
+Jesus Gonzalez
+:::
+
+::: {.name-card}
+Ester Pan
+:::
 
 ::: {.name-card}
 Joe Shem
@@ -80,6 +88,10 @@ Joe Shem
 
 ::: {.name-card}
 Devlan Smith
+:::
+
+::: {.name-card}
+Emily Vang
 :::
 
 ::::
@@ -144,8 +156,28 @@ Levi Williams
 ## Lab Photos
 
 ::: {.gallery-section}
-### PhD Graduation 2026
+### Psychonomics 2026
 
+:::: {.photo-gallery .photo-gallery-featured}
+
+::: {.gallery-item}
+[![](img/psychonomics_2026_gawel.jpeg){.gallery-image fig-alt="Olivia presents at Psychonomics, 2026"}](img/psychonomics_2026_gawel.jpeg)
+:::
+
+::: {.gallery-item}
+[![](img/psychonomics_2026_gokcen.jpeg.jpeg){.gallery-image fig-alt="Olivia presents at Psychonomics, 2026"}](img/psychonomics_2026_gokcen.jpeg)
+:::
+
+::: {.gallery-item}
+[![](img/psychonomics_2026_kennedy.jpeg){.gallery-image fig-alt="Olivia presents at Psychonomics, 2026"}](img/psychonomics_2026_kennedy.jpeg)
+:::
+
+::::
+:::
+
+::: {.gallery-section}
+### PhD Graduation 2026
+Congrats to Tevin and Ellis!
 :::: {.photo-gallery .photo-gallery-featured}
 
 ::: {.gallery-item}

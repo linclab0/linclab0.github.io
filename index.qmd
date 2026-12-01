@@ -44,6 +44,12 @@ touch](contact.qmd).
 ::: {.news-item}
 <span class="news-date">August 2026</span>
 
+**Olivia Gawel**, **Yasemin Gokcen**, and **Amy Kennedy** presented at Psychonomics in San Diego!
+
+:::
+::: {.news-item}
+<span class="news-date">August 2026</span>
+
 Welcome to new PhD students **Judy Chen** and **Amy Kennedy**!
 
 :::
