@@ -158,18 +158,18 @@ Levi Williams
 ::: {.gallery-section}
 ### Psychonomics 2026
 
-:::: {.photo-gallery .photo-gallery-featured}
+:::: {.photo-gallery}
 
 ::: {.gallery-item}
 [![](img/psychonomics_2026_gawel.jpeg){.gallery-image fig-alt="Olivia presents at Psychonomics, 2026"}](img/psychonomics_2026_gawel.jpeg)
 :::
 
 ::: {.gallery-item}
-[![](img/psychonomics_2026_gokcen.jpeg.jpeg){.gallery-image fig-alt="Olivia presents at Psychonomics, 2026"}](img/psychonomics_2026_gokcen.jpeg)
+[![](img/psychonomics_2026_gokcen.jpeg){.gallery-image fig-alt="Yas presents at Psychonomics, 2026"}](img/psychonomics_2026_gokcen.jpeg)
 :::
 
 ::: {.gallery-item}
-[![](img/psychonomics_2026_kennedy.jpeg){.gallery-image fig-alt="Olivia presents at Psychonomics, 2026"}](img/psychonomics_2026_kennedy.jpeg)
+[![](img/psychonomics_2026_kennedy.jpeg){.gallery-image fig-alt="Amy presents at Psychonomics, 2026"}](img/psychonomics_2026_kennedy.jpeg)
 :::
 
 ::::
@@ -177,7 +177,9 @@ Levi Williams
 
 ::: {.gallery-section}
 ### PhD Graduation 2026
+
 Congrats to Tevin and Ellis!
+
 :::: {.photo-gallery .photo-gallery-featured}
 
 ::: {.gallery-item}
