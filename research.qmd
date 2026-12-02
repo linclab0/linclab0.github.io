@@ -8,6 +8,14 @@ toc-title: "Years"
 
 ## 2026
 
+- **Language Comprehension is Tuned to Both Production and Memory Noise** </br>
+Gawel, O., & Ryskin, R. </br>
+Talk at _Psychonomics, San Diego_
+
+- **Sensitivity of Word Reading Times to Context Memory Gatinge** </br>
+Gokcen, Y., Ryskin, R., Noelle, D </br>
+Poster at _Psychonomics, San Diego_
+
 - [**Preserved topography, lateralization, selectivity, and within-network functional connectivity in older brains**](https://www.nature.com/articles/s41467-026-76598-x) </br>
 Billot, A., Jhingan, N., Varkanitsa, M., Wolna, A., Shain, C., Blank, I., Ryskin, R., Kiran, S., & Fedorenko, E. </br>
 Paper in _Nature Communications_
